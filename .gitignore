@@ -15,3 +15,14 @@ keystore.properties
 # filename here is a stale build one drag-and-drop away from the Play Console. The artifact
 # to upload is always app/build/outputs/bundle/release/app-release.aab.
 dist/
+node_modules/
+.next/
+.terraform/
+.venv/
+venv/
+__pycache__/
+.ruff_cache/
+.pytest_cache/
+.svelte-kit/
+.wrangler/
+.turbo/
